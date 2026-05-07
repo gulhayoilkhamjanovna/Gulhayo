@@ -1,0 +1,15 @@
+def sabzavot_malumot(nomi):
+    if nomi == "Sabzi":
+        return "Sabzi ko'z uchun foydali"
+    elif nomi == "Kartoshka":
+        return "Kartoshka energiya beradi"
+    elif nomi == "Piyoz":
+        return "Piyoz shamollashga foydali"
+    elif nomi == "Pomidor":
+        return "Pomidor qon uchun foydali"
+    else:
+        return "Bunday sabzavot ro'yxatda yo'q"
+
+nomi = input("Sabzavot nomini kiriting: ")
+natija = sabzavot_malumot(nomi)
+print(natija)
